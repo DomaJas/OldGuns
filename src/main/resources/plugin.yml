@@ -1,0 +1,4 @@
+name: OldGuns
+version: '1.0-Release'
+main: com.domaja.oldguns
+api-version: '1.21'
